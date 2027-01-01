@@ -78,6 +78,14 @@ resource "aws_s3_object" "index" {
   source_hash  = filemd5("./index.html")
 }
 
+resource "aws_s3_object" "style" {
+  bucket       = aws_s3_bucket.svzez_com.id
+  key          = "style.css"
+  source       = "./style.css"
+  content_type = "text/css"
+  source_hash  = filemd5("./style.css")
+}
+
 resource "aws_s3_object" "running_index" {
   bucket       = aws_s3_bucket.svzez_com.id
   key          = "running/index.html"

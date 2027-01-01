@@ -1,119 +1,12 @@
 <!doctype html>
-<html>
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta http-equiv="Cache-control" content="public">
-        <link href='https://fonts.googleapis.com/css?family=Source+Code+Pro:400' rel='stylesheet' type='text/css'>
+        <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@400;700&amp;display=swap" rel="stylesheet">
         <link rel="icon" href="data:;base64,iVBORw0KGgo=">
-        <style>
-            #titulo {
-                font-size: 2em;
-                font-weight: bold;
-            }
-            #principal {
-                margin: auto;
-                width: 90%;
-                padding-bottom: 3em;
-            }
-            #principal > * {
-                max-width: 46rem;
-            }
-            #cabeza {
-                margin: auto;
-                padding-top: 5px;
-                width: 90%;
-                display: flex;
-                justify-content: space-between;
-                align-items: baseline;
-            }
-            html {
-                margin: 0;
-            }
-            a {
-                color: inherit;
-                text-decoration: none;
-            }
-            #principal a {
-                text-decoration: underline;
-            }
-            body {
-                margin: 0;
-                background-color: #fafafa;
-                color: black;
-                padding: 0;
-                font-family: 'Source Code Pro';
-                font-weight: 200;
-                line-height: 1.5;
-            }
-            h1, h2, h3 {
-                font-weight: 400;
-            }
-            h1 {
-                font-size: 1.5em;
-            }
-            h2 {
-                font-size: 1.2em;
-                margin-top: 2.5em;
-            }
-            h3 {
-                font-size: 1em;
-                margin-bottom: 0.25em;
-            }
-            h3 + p {
-                margin-top: 0;
-            }
-            .apagado {
-                color: #666;
-            }
-            .resaltado {
-                background-color: black;
-                color: white;
-                font-weight: 400;
-            }
-            /* Chart */
-            #chart {
-                overflow-x: auto;
-            }
-            #chart svg {
-                display: block;
-                width: 100%;
-                min-width: 560px;
-                height: auto;
-            }
-            .leyenda span {
-                margin-right: 1em;
-                white-space: nowrap;
-            }
-            .leyenda i {
-                display: inline-block;
-                width: 10px;
-                height: 10px;
-                margin-right: 0.4em;
-            }
-            .base  { background: #c4c4c4; }
-            .peak  { background: #8a8a8a; }
-            .taper { background: #555; }
-            .race  { background: #111; }
-            /* Race table */
-            .tabla {
-                overflow-x: auto;
-            }
-            table {
-                border-collapse: collapse;
-                width: 100%;
-            }
-            th, td {
-                text-align: left;
-                padding: 0.4em 0.6em;
-                border-bottom: 1px solid #ddd;
-                white-space: nowrap;
-            }
-            th {
-                font-weight: 400;
-                color: #666;
-            }
-        </style>
+        <link rel="stylesheet" href="/style.css?v=1">
         <title>Sub-2:00, the Long Way</title>
     </head>
     <body>
@@ -136,7 +29,70 @@
                 </ul>
 
                 <h2>Weekly volume</h2>
-                <div id="chart"></div>
+                <div id="chart">
+                    <svg role="img" aria-label="Weekly running volume over 19 weeks, peaking near 50 km in week 14">
+                        <text x="-32" y="12">km / week</text>
+                        <line x1="0" x2="100%" y1="262" y2="262"/>
+                        <text x="-8" y="266" text-anchor="end">0</text>
+                        <line x1="0" x2="100%" y1="222" y2="222"/>
+                        <text x="-8" y="226" text-anchor="end">10</text>
+                        <line x1="0" x2="100%" y1="182" y2="182"/>
+                        <text x="-8" y="186" text-anchor="end">20</text>
+                        <line x1="0" x2="100%" y1="142" y2="142"/>
+                        <text x="-8" y="146" text-anchor="end">30</text>
+                        <line x1="0" x2="100%" y1="102" y2="102"/>
+                        <text x="-8" y="106" text-anchor="end">40</text>
+                        <line x1="0" x2="100%" y1="62" y2="62"/>
+                        <text x="-8" y="66" text-anchor="end">50</text>
+                        <rect class="base" x="0.58%" y="140.8" width="4.11%" height="121.2"><title>Week 1: 30.3 km</title></rect>
+                        <rect class="base" x="5.84%" y="128" width="4.11%" height="134"><title>Week 2: 33.5 km</title></rect>
+                        <rect class="base" x="11.11%" y="220.8" width="4.11%" height="41.2"><title>Week 3: 10.3 km</title></rect>
+                        <rect class="base" x="16.37%" y="122" width="4.11%" height="140"><title>Week 4: 35 km</title></rect>
+                        <rect class="base" x="21.63%" y="162" width="4.11%" height="100"><title>Week 5: 25 km</title></rect>
+                        <rect class="base" x="26.89%" y="114" width="4.11%" height="148"><title>Week 6: 37 km</title></rect>
+                        <rect class="base" x="32.16%" y="84.4" width="4.11%" height="177.6"><title>Week 7: 44.4 km</title></rect>
+                        <rect class="base" x="37.42%" y="95.6" width="4.11%" height="166.4"><title>Week 8: 41.6 km</title></rect>
+                        <rect class="base" x="42.68%" y="137.2" width="4.11%" height="124.8"><title>Week 9: 31.2 km</title></rect>
+                        <rect class="base" x="47.95%" y="115.6" width="4.11%" height="146.4"><title>Week 10: 36.6 km</title></rect>
+                        <rect class="peak" x="53.21%" y="123.6" width="4.11%" height="138.4"><title>Week 11: 34.6 km</title></rect>
+                        <rect class="peak" x="58.47%" y="85.6" width="4.11%" height="176.4"><title>Week 12: 44.1 km</title></rect>
+                        <rect class="peak" x="63.74%" y="114" width="4.11%" height="148"><title>Week 13: 37 km</title></rect>
+                        <rect class="peak" x="69.00%" y="64" width="4.11%" height="198"><title>Week 14: 49.5 km</title></rect>
+                        <rect class="peak" x="74.26%" y="101.6" width="4.11%" height="160.4"><title>Week 15: 40.1 km</title></rect>
+                        <rect class="peak" x="79.53%" y="108.8" width="4.11%" height="153.2"><title>Week 16: 38.3 km</title></rect>
+                        <rect class="taper" x="84.79%" y="100.8" width="4.11%" height="161.2"><title>Week 17: 40.3 km</title></rect>
+                        <rect class="taper" x="90.05%" y="144.4" width="4.11%" height="117.6"><title>Week 18: 29.4 km</title></rect>
+                        <rect class="race" x="95.32%" y="128.8" width="4.11%" height="133.2"><title>Week 19: 33.3 km</title></rect>
+                        <text x="2.63%" y="280" text-anchor="middle">1</text>
+                        <text class="extra" x="7.89%" y="280" text-anchor="middle">2</text>
+                        <text class="extra" x="13.16%" y="280" text-anchor="middle">3</text>
+                        <text x="18.42%" y="280" text-anchor="middle">4</text>
+                        <text class="extra" x="23.68%" y="280" text-anchor="middle">5</text>
+                        <text class="extra" x="28.95%" y="280" text-anchor="middle">6</text>
+                        <text x="34.21%" y="280" text-anchor="middle">7</text>
+                        <text class="extra" x="39.47%" y="280" text-anchor="middle">8</text>
+                        <text class="extra" x="44.74%" y="280" text-anchor="middle">9</text>
+                        <text x="50.00%" y="280" text-anchor="middle">10</text>
+                        <text class="extra" x="55.26%" y="280" text-anchor="middle">11</text>
+                        <text class="extra" x="60.53%" y="280" text-anchor="middle">12</text>
+                        <text x="65.79%" y="280" text-anchor="middle">13</text>
+                        <text class="extra" x="71.05%" y="280" text-anchor="middle">14</text>
+                        <text class="extra" x="76.32%" y="280" text-anchor="middle">15</text>
+                        <text x="81.58%" y="280" text-anchor="middle">16</text>
+                        <text class="extra" x="86.84%" y="280" text-anchor="middle">17</text>
+                        <text class="extra" x="92.11%" y="280" text-anchor="middle">18</text>
+                        <text x="97.37%" y="280" text-anchor="middle">19</text>
+                        <line class="guia" x1="13.16%" x2="13.16%" y1="55" y2="218.8"/>
+                        <text class="nota" x="13.16%" y="50" text-anchor="middle">Sick</text>
+                        <line class="guia" x1="55.26%" x2="55.26%" y1="55" y2="121.6"/>
+                        <text class="nota" x="55.26%" y="50" text-anchor="middle">Hip flexor</text>
+                        <line class="guia" x1="71.05%" x2="71.05%" y1="37" y2="62"/>
+                        <text class="nota" x="71.05%" y="32" text-anchor="middle">22.4 km run</text>
+                        <line class="guia" x1="97.37%" x2="97.37%" y1="55" y2="126.8"/>
+                        <text class="nota" x="100%" y="50" text-anchor="end">Race</text>
+                        <text x="50%" y="298" text-anchor="middle">week</text>
+                    </svg>
+                </div>
                 <p class="leyenda apagado">
                     <span><i class="base"></i>Base</span>
                     <span><i class="peak"></i>Peak</span>
@@ -205,33 +161,5 @@
                     Gear: Garmin Instinct and a Garmin HRM 200 chest strap. Not medical advice; see a physio when something doesn't settle.</p>
             </div>
         </main>
-        <script>
-        (function(){
-          var weeks=[30.3,33.5,10.3,35,25,37,44.4,41.6,31.2,36.6,34.6,44.1,37,49.5,40.1,38.3,40.3,29.4,33.3];
-          var fill=function(i){return i<10?"#c4c4c4":i<16?"#8a8a8a":i<18?"#555":"#111"};
-          var notes={2:"Sick",10:"Hip flexor",13:"22.4 km run",18:"Race"};
-          var font="font-family=\"Source Code Pro, monospace\"";
-          var W=760,H=280,L=40,R=12,T=26,B=40,max=50;
-          var pw=W-L-R, ph=H-T-B, bw=pw/weeks.length, gap=bw*0.22;
-          var y=function(v){return T+ph-(v/max)*ph};
-          var s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Weekly running volume over 19 weeks, peaking near 50 km in week 14">';
-          [0,10,20,30,40,50].forEach(function(t){
-            s+='<line x1="'+L+'" x2="'+(W-R)+'" y1="'+y(t)+'" y2="'+y(t)+'" stroke="#ddd" stroke-width="1"/>';
-            s+='<text x="'+(L-8)+'" y="'+(y(t)+4)+'" text-anchor="end" '+font+' font-size="11" fill="#666">'+t+'</text>';
-          });
-          s+='<text x="'+L+'" y="12" '+font+' font-size="11" fill="#666">km / week</text>';
-          weeks.forEach(function(v,i){
-            var x=L+i*bw+gap/2, w=bw-gap;
-            s+='<rect x="'+x.toFixed(1)+'" y="'+y(v).toFixed(1)+'" width="'+w.toFixed(1)+'" height="'+(T+ph-y(v)).toFixed(1)+'" fill="'+fill(i)+'"><title>Week '+(i+1)+': '+v+' km</title></rect>';
-            s+='<text x="'+(x+w/2).toFixed(1)+'" y="'+(H-B+16)+'" text-anchor="middle" '+font+' font-size="10.5" fill="#666">'+(i+1)+'</text>';
-            if(notes[i]!==undefined){
-              s+='<text x="'+(x+w/2).toFixed(1)+'" y="'+(y(v)-7).toFixed(1)+'" text-anchor="middle" '+font+' font-size="11" fill="black">'+notes[i]+'</text>';
-            }
-          });
-          s+='<text x="'+(L+pw/2)+'" y="'+(H-4)+'" text-anchor="middle" '+font+' font-size="11" fill="#666">week</text>';
-          s+='</svg>';
-          document.getElementById("chart").innerHTML=s;
-        })();
-        </script>
     </body>
 </html>

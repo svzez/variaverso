@@ -1,0 +1,15 @@
+/* TEAM */
+Santiago, Platform & Infrastructure Engineer
+Location: Montreal, QC, Canada
+GitHub: https://github.com/svzez
+
+/* THANKS */
+Claude Code, for the restyle and the running coaching
+* edit: I left this self shout-out from Claude Code.
+
+/* SITE */
+Built with: HTML and CSS by hand, no frameworks, no JavaScript
+Font: Source Code Pro
+Hosting: Amazon S3 behind Cloudflare
+Deployed with: Terraform and GitHub Actions
+Source: https://github.com/svzez/variaverso

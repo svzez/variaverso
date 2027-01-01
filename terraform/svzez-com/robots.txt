@@ -1,0 +1,7 @@
+# Hello, robot. Everything here is public, so come on in.
+
+User-agent: *
+Content-Signal: search=yes, ai-input=yes
+Allow: /
+
+Sitemap: https://svzez.com/sitemap.xml

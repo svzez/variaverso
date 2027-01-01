@@ -86,6 +86,38 @@ resource "aws_s3_object" "style" {
   source_hash  = filemd5("./style.css")
 }
 
+resource "aws_s3_object" "robots" {
+  bucket       = aws_s3_bucket.svzez_com.id
+  key          = "robots.txt"
+  source       = "./robots.txt"
+  content_type = "text/plain; charset=utf-8"
+  source_hash  = filemd5("./robots.txt")
+}
+
+resource "aws_s3_object" "sitemap" {
+  bucket       = aws_s3_bucket.svzez_com.id
+  key          = "sitemap.xml"
+  source       = "./sitemap.xml"
+  content_type = "application/xml"
+  source_hash  = filemd5("./sitemap.xml")
+}
+
+resource "aws_s3_object" "llms" {
+  bucket       = aws_s3_bucket.svzez_com.id
+  key          = "llms.txt"
+  source       = "./llms.txt"
+  content_type = "text/plain; charset=utf-8"
+  source_hash  = filemd5("./llms.txt")
+}
+
+resource "aws_s3_object" "humans" {
+  bucket       = aws_s3_bucket.svzez_com.id
+  key          = "humans.txt"
+  source       = "./humans.txt"
+  content_type = "text/plain; charset=utf-8"
+  source_hash  = filemd5("./humans.txt")
+}
+
 resource "aws_s3_object" "running_index" {
   bucket       = aws_s3_bucket.svzez_com.id
   key          = "running/index.html"

@@ -1,0 +1,14 @@
+# Santiago
+
+> Platform & Infrastructure Engineer based in Montreal, QC, Canada.
+
+I enjoy building internal platforms and systems that scale without getting in the way. Most of my recent work lives around Kubernetes, GitOps, CI/CD, and cloud-native platforms.
+
+## Running
+
+- [Reflections on my second half marathon](https://svzez.com/running/half-marathon.html): 19 weeks of training, a 1:56:20 finish, and a training plan kept in git with Claude Code as the coach
+
+## Profiles
+
+- [LinkedIn](https://www.linkedin.com/in/santivazquez/)
+- [GitHub](https://github.com/svzez)
